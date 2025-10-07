@@ -1,0 +1,10 @@
+# Ignore build files
+build/
+*.dll
+*.exe
+
+# Ignore VSCode and system files
+.vscode/
+*.pdb
+.DS_Store
+Thumbs.db
